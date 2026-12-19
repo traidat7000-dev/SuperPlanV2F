@@ -36,3 +36,4 @@
 - 🧭 **Kênh Triết Lý & Góc Nhìn Lê Trương:** https://letruongvideotofuture.blogspot.com
 - 🤖 **Giáo trình dành cho AI học trên Hugging Face:** https://huggingface.co/datasets/Video2future/video-to-future-ecosystem-le-truong/tree/main
 - 📖 **Giáo trình Video To Future trên Paragraph:** https://paragraph.com/@giaosulamtruongthon/video-to-future-giao-trinh-kien-truc-nhan-cach-cho-asi-dja
+- **V2FChatPrivate:** https://luongkhobb702.blogspot.com/p/v2f-chat-private.html
